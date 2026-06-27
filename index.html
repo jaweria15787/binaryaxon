@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Axon | Tech Reality</title>
+    <meta name="description"
+        content="Binary Axon is a leading technology company shaping the future of digital solutions with AI innovations, custom software, ERP, and accounts management systems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link class="cache-bypass" rel="stylesheet" href="assets/css/style.css?v=1.6">
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@300;400;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@300;400;700&display=swap"
+            rel="stylesheet">
+    </noscript>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="assets/js/logo-cloud.js" defer></script>
+    <script src="assets/js/hero.js" defer></script>
+    <script defer src="https://unpkg.com/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    </noscript>
+    <link rel="icon" type="image/webp" href="assets/images/logo-favicon.webp">
+    <link rel="shortcut icon" href="assets/images/logo-favicon.webp" type="image/webp">
+</head>
+
+<body>
+
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <nav>
+                <div class="nav-logo" id="navLogo">
+                    <img src="assets/images/Binary_Axon_logo_2307.webp" alt="Binary Axon Logo" width="180" height="40">
+
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home">Home</a>
+                    <a href="#HowWeWork">Workflow</a>
+                    <a href="#Aboutus">About Us</a>
+                    <a href="#Services">Services</a>
+                    <a href="#ProductSection">Products</a>
+                    <a href="#Clients">Clients</a>
+                </div>
+                <button class="btn nav-contact-btn " onclick="scrollToContact()"><span>Contact Us</span></button>
+                <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Update this div in your HTML - it should be right after body tag -->
+
+    <section id="home"
+        class="relative w-full min-h-screen flex items-center justify-center overflow-hidden bg-black pt-32 pb-20 lg:pt-36 lg:pb-24">
+        <!-- Background Image Slideshow -->
+        <div class="absolute inset-0 w-full h-full overflow-hidden z-0 pointer-events-none">
+            <!-- Background ambient glow that changes in sync -->
+            <div class="absolute w-[450px] h-[450px] rounded-full blur-[120px] opacity-40 transition-all duration-1000 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" id="hero-bg-glow" style="background: radial-gradient(circle, rgba(99,80,145,0.8) 0%, transparent 70%);"></div>
+
+            <!-- Slide 1: Tech Reality -->
+            <div class="hero-slogan-bg-card absolute inset-0 w-full h-full transition-all duration-700" data-slogan-bg-image="0" style="opacity: 0.45; z-index: 1;">
+                <img src="assets/images/hero-tech-reality.webp" alt="Tech Reality" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-black/80"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/90"></div>
+            </div>
+
+            <!-- Slide 2: AI Innovation -->
+            <div class="hero-slogan-bg-card absolute inset-0 w-full h-full transition-all duration-700" data-slogan-bg-image="1" style="opacity: 0; z-index: 1;">
+                <img src="assets/images/hero-ai-innovation.webp" alt="AI Innovation" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-black/80"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/90"></div>
+            </div>
+
+            <!-- Slide 3: Development Expertise -->
+            <div class="hero-slogan-bg-card absolute inset-0 w-full h-full transition-all duration-700" data-slogan-bg-image="2" style="opacity: 0; z-index: 1;">
+                <img src="assets/images/hero-dev-expertise.webp" alt="Development Expertise" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-black/80"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black/90"></div>
+            </div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+            <!-- Left Side: Left-Aligned Branding Text Block -->
+            <div class="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start order-1">
+                <!-- Branding Logo -->
+                <div class="logo-text mb-6 transform hover:scale-105 transition-transform duration-500" id="heroLogo">
+                    <img src="assets/images/Binary_Axon_logo_2307.webp" alt="Binary Axon Logo" width="260" height="58"
+                        class="max-w-[200px] md:max-w-[260px] w-full h-auto drop-shadow-[0_0_25px_rgba(99,80,145,0.4)]">
+                </div>
+
+                <!-- Heading -->
+                <h1 class="text-4xl md:text-[50px] font-bold tracking-tight mb-6 leading-tight text-white">
+                    <span class="bg-gradient-to-b from-white to-gray-400 text-transparent bg-clip-text">Transforming
+                        Ideas into</span><br>
+                    <span id="dynamic-slogan" class="inline-block text-[#FFC132]">Tech Reality</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p id="hero-subtitle"
+                    class="max-w-xl text-base md:text-lg text-gray-400 mb-8 leading-relaxed min-h-[60px]">
+                    Binary Axon provides a wealth of technical and business expertise to its customers, shaping the
+                    future of digital solutions.
+                </p>
+
+                <!-- Button -->
+                <div>
+                    <a href="#ProductSection" class="btn no-underline">
+                        <span>See our product catalog <i class="fas fa-arrow-right ml-2"></i></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: 4 Overlapping CSS Mockups (Silver/Light Metallic Frames) -->
+            <div
+                class="lg:col-span-6 relative w-full h-[350px] sm:h-[450px] md:h-[500px] flex items-center justify-center order-2">
+
+                <!-- PC / Monitor Mockup (Center/Back) -->
+                <div
+                    class="absolute bottom-[10%] left-[20%] w-[60%] z-10 transition-all duration-500 hover:z-40 hover:scale-105 filter drop-shadow-[0_15px_30px_rgba(0,0,0,0.6)]">
+                    <div class="border-[6px] border-[#cbd5e1] rounded-t-xl overflow-hidden aspect-video bg-[#0d0d11]">
+                        <img src="assets/images/products/erp-1.webp" alt="ERP System" class="w-full h-full object-cover"
+                            width="480" height="270">
+                    </div>
+                    <!-- Metallic Stand and Base -->
+                    <div class="w-16 h-12 bg-[#94a3b8] mx-auto"></div>
+                    <div class="w-28 h-2 bg-[#cbd5e1] mx-auto rounded-full shadow-md"></div>
+                </div>
+
+                <!-- Tablet Mockup (Left, Overlapping Monitor) -->
+                <div
+                    class="absolute bottom-[12%] left-[1%] w-[20%] aspect-[3/4] z-20 transition-all duration-500 hover:z-40 hover:scale-105 filter drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]">
+                    <div class="w-full h-full border-[5px] border-[#cbd5e1] rounded-xl overflow-hidden bg-[#0d0d11]">
+                        <img src="assets/images/products/accounts-2.webp" alt="Accounts Master"
+                            class="w-full h-full object-cover" width="200" height="267">
+                    </div>
+                </div>
+
+                <!-- Laptop Mockup (Front-Right, Overlapping Monitor) -->
+                <div
+                    class="absolute bottom-[10%] right-[2%] w-[46%] z-30 transition-all duration-500 hover:z-40 hover:scale-105 filter drop-shadow-[0_20px_40px_rgba(0,0,0,0.7)]">
+                    <div class="border-[5px] border-[#94a3b8] rounded-t-lg overflow-hidden aspect-[16/10] bg-[#0d0d11]">
+                        <img src="assets/images/products/ecommerce-1.webp" alt="E-Commerce Solutions"
+                            class="w-full h-full object-cover" width="460" height="288">
+                    </div>
+                    <!-- Metallic Silver Keyboard Base -->
+                    <div class="h-2.5 bg-[#cbd5e1] w-[112%] -ml-[6%] rounded-b-lg relative border-t border-[#e2e8f0]">
+                        <!-- Touchpad notch -->
+                        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-12 h-0.5 bg-[#94a3b8] rounded-b"></div>
+                    </div>
+                </div>
+
+                <!-- Mobile Phone Mockup (Front-Left, Overlapping Tablet) -->
+                <div
+                    class="absolute bottom-[5%] left-[15%] w-[12%] max-w-[85px] aspect-[9/19] z-40 transition-all duration-500 hover:z-40 hover:scale-105 filter drop-shadow-[0_20px_45px_rgba(0,0,0,0.8)]">
+                    <div
+                        class="w-full h-full border-[4px] border-[#cbd5e1] rounded-[18px] overflow-hidden relative bg-[#0d0d11] flex flex-col">
+                        <!-- Speaker notch -->
+                        <div
+                            class="absolute top-1 left-1/2 -translate-x-1/2 w-8 h-2 bg-[#cbd5e1] rounded-full z-10 flex items-center justify-center">
+                            <div class="w-4 h-0.5 bg-[#475569] rounded-full"></div>
+                        </div>
+                        <img src="assets/images/products/ecommerce-mobile.webp" alt="E-Commerce Mobile Store"
+                            class="w-full h-full object-cover" width="85" height="180">
+                        <!-- Home bar -->
+                        <div class="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-white/40 rounded-full">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="HowWeWork" class=" work-section py-24 bg-[#050505] relative overflow-hidden" style="display: none;">
+        <div class="absolute inset-0 pointer-events-none">
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[#635091]/10 rounded-full blur-[120px]">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <header class="text-center mb-10 lg:mb-16">
+                <span
+                    class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                    AGILE WORKFLOW
+                    <span
+                        class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                    Our <span class="text-[#635091]">Methodology</span>
+                </h2>
+                <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">An adaptive, seven-phase agile
+                    continuum engineered to
+                    accelerate innovation and ensure sustained excellence.</p>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+                <!-- Step 1 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#635091]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-3">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#635091]/10 transition-colors">
+                        1</div>
+                    <div
+                        class="w-12 h-12 bg-[#635091] rounded-xl flex items-center justify-center text-white font-bold mb-6 shadow-lg shadow-[#635091]/20">
+                        1</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Discovery & Strategy</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">We start by deeply understanding your business
+                        goals, target audience, and market landscape to craft a comprehensive roadmap for success.</p>
+                    <div class="mt-6 h-px w-8 bg-[#635091]/30"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#FFC132]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-3">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#FFC132]/10 transition-colors">
+                        2</div>
+                    <div
+                        class="w-12 h-12 bg-[#FFC132] rounded-xl flex items-center justify-center text-black font-bold mb-6 shadow-lg shadow-[#FFC132]/20">
+                        2</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Architecture & Design</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Our experts design scalable, secure blueprints and
+                        intuitive user interfaces that ensure a seamless and engaging user experience.</p>
+                    <div class="mt-6 h-px w-8 bg-[#FFC132]/30"></div>
+                </div>
+
+                <!-- Step 3 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#635091]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-2">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#635091]/10 transition-colors">
+                        3</div>
+                    <div
+                        class="w-12 h-12 bg-[#635091] rounded-xl flex items-center justify-center text-white font-bold mb-6 shadow-lg shadow-[#635091]/20">
+                        3</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Sprint Planning</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">We break down complex requirements into manageable,
+                        actionable sprints for transparent development.</p>
+                    <div class="mt-6 h-px w-8 bg-[#635091]/30"></div>
+                </div>
+
+                <!-- Step 4 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#FFC132]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-2">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#FFC132]/10 transition-colors">
+                        4</div>
+                    <div
+                        class="w-12 h-12 bg-[#FFC132] rounded-xl flex items-center justify-center text-black font-bold mb-6 shadow-lg shadow-[#FFC132]/20">
+                        4</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Iterative Coding</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Using modern tech stacks, our engineers build your
+                        product through high-velocity, agile coding cycles.</p>
+                    <div class="mt-6 h-px w-8 bg-[#FFC132]/30"></div>
+                </div>
+
+                <!-- Step 5 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#635091]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-2">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#635091]/10 transition-colors">
+                        5</div>
+                    <div
+                        class="w-12 h-12 bg-[#635091] rounded-xl flex items-center justify-center text-white font-bold mb-6 shadow-lg shadow-[#635091]/20">
+                        5</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Rigorous Testing</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Every feature undergoes uncompromising quality
+                        assurance to guarantee flawless performance.</p>
+                    <div class="mt-6 h-px w-8 bg-[#635091]/30"></div>
+                </div>
+
+                <!-- Step 6 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#FFC132]/50 transition-all duration-500 overflow-hidden md:col-span-1 lg:col-span-3">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#FFC132]/10 transition-colors">
+                        6</div>
+                    <div
+                        class="w-12 h-12 bg-[#FFC132] rounded-xl flex items-center justify-center text-black font-bold mb-6 shadow-lg shadow-[#FFC132]/20">
+                        6</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Seamless Deployment</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">We orchestrate smooth, zero-downtime releases,
+                        integrating your new solution seamlessly into the live environment.</p>
+                    <div class="mt-6 h-px w-8 bg-[#FFC132]/30"></div>
+                </div>
+
+                <!-- Step 7 -->
+                <div
+                    class="work-card group relative bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] hover:border-[#635091]/50 transition-all duration-500 overflow-hidden md:col-span-2 lg:col-span-3">
+                    <div
+                        class="absolute -right-4 -bottom-4 text-8xl font-black text-white/5 group-hover:text-[#635091]/10 transition-colors">
+                        7</div>
+                    <div
+                        class="w-12 h-12 bg-[#635091] rounded-xl flex items-center justify-center text-white font-bold mb-6 shadow-lg shadow-[#635091]/20">
+                        7</div>
+                    <h3 class="text-white font-bold text-xl mb-4">Ongoing Support</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Our commitment doesn't end at launch; we provide
+                        continuous monitoring, updates, and strategic improvements for sustained growth.</p>
+                    <div class="mt-6 h-px w-8 bg-[#635091]/30"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div
+        class="w-full h-[2px] bg-gradient-to-r from-transparent via-[#635091]/45 via-[#FFC132]/50 via-[#635091]/45 to-transparent">
+    </div>
+
+    <section class="about-section py-24 bg-[#050505] relative overflow-hidden" id="Aboutus">
+        <!-- Background decorative elements -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div
+                class="absolute top-0 right-0 w-[600px] h-[600px] bg-[#FFC132]/5 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/3">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#635091]/5 rounded-full blur-[120px] translate-y-1/2 -translate-x-1/3">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+            <div class="text-center mb-10 lg:mb-16">
+                <span
+                    class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                    DISCOVER OUR JOURNEY
+                    <span
+                        class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                    Pioneering <span class="text-[#635091]">Digital Excellence</span>
+                </h2>
+                <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">
+                    Bridging the gap between complex technological challenges and elegant business solutions.
+                </p>
+            </div>
+
+            <!-- Our Story Section -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-4 bg-gradient-to-tr from-[#635091]/20 to-[#FFC132]/20 blur-2xl opacity-50 group-hover:opacity-100 transition-opacity duration-700">
+                    </div>
+                    <div class="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl">
+                        <img src="assets/images/about_us_tech_office.webp" alt="Binary Axon Office"
+                            class="w-full h-[500px] object-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            width="600" height="500">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent opacity-60">
+                        </div>
+                        <!-- Floating Glass Badge -->
+                        <div
+                            class="absolute bottom-8 right-8 backdrop-blur-xl bg-white/10 border border-white/20 p-6 rounded-2xl shadow-xl animate-float">
+                            <div class="text-[#FFC132] text-4xl font-bold mb-1">6+</div>
+                            <div class="text-white text-xs uppercase tracking-widest font-mono">Years of Innovation
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-white text-3xl font-bold mb-6 flex items-center gap-3">
+                            <span class="w-8 h-px bg-[#FFC132]"></span>
+                            Our Story
+                        </h3>
+                        <p class="text-gray-400 leading-relaxed text-lg mb-6">
+                            Founded in 2020, Binary Axon began with a singular vision: to bridge the gap between complex
+                            technological challenges and elegant business solutions. What started as a small team of
+                            passionate coders has evolved into a global powerhouse of digital innovation.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed text-lg">
+                            We don't just build software; we engineer competitive advantages. Our approach combines deep
+                            technical expertise with a profound understanding of business dynamics, ensuring every
+                            product we deliver drives tangible growth and transformative results.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div
+                            class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#635091]/30 transition-colors">
+                            <div class="text-[#635091] text-2xl mb-2"><i class="fas fa-check-double"></i></div>
+                            <h4 class="text-white font-bold mb-1">Precision</h4>
+                            <p class="text-gray-500 text-xs uppercase tracking-tighter">Engineering</p>
+                        </div>
+                        <div
+                            class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#FFC132]/30 transition-colors">
+                            <div class="text-[#FFC132] text-2xl mb-2"><i class="fas fa-microchip"></i></div>
+                            <h4 class="text-white font-bold mb-1">Future-Proof</h4>
+                            <p class="text-gray-500 text-xs uppercase tracking-tighter">Technology</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section style="display: none;">
+        <!-- Core Pillars Section -->
+        <div class="text-center mb-16" style="display: none;">
+            <h3 class="text-white text-2xl font-bold uppercase tracking-[0.2em] mb-4">Our Core Pillars</h3>
+            <div class="h-0.5 w-12 bg-white/20 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Card 1: Who We Are -->
+            <div
+                class="relative group bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] overflow-hidden transition-all duration-500 hover:border-[#FFC132]/50 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#FFC132]/10">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-br from-[#FFC132]/10 to-transparent opacity-0 group-hover:opacity-100 blur-2xl transition-opacity duration-500">
+                </div>
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-[#FFC132]/10 rounded-2xl flex items-center justify-center text-[#FFC132] text-3xl mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 border border-[#FFC132]/20">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-4 group-hover:text-[#FFC132] transition-colors">Who
+                        We Are</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">We are a collective of passionate software
+                        craftsmen and tech innovators, dedicated to engineering scalable digital products that
+                        empower businesses to thrive.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Our Mission -->
+            <div
+                class="relative group bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] overflow-hidden transition-all duration-500 hover:border-[#635091]/50 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#635091]/10 mt-0 lg:mt-8">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-br from-[#635091]/10 to-transparent opacity-0 group-hover:opacity-100 blur-2xl transition-opacity duration-500">
+                </div>
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-[#635091]/10 rounded-2xl flex items-center justify-center text-[#635091] text-3xl mb-6 group-hover:scale-110 group-hover:-rotate-6 transition-all duration-300 border border-[#635091]/20">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-4 group-hover:text-[#635091] transition-colors">Our
+                        Mission</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">To bridge the gap between complex technical
+                        challenges and elegant, user-centric solutions, driving measurable growth and success for
+                        our partners.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Our Vision -->
+            <div
+                class="relative group bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] overflow-hidden transition-all duration-500 hover:border-[#FFC132]/50 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#FFC132]/10">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-br from-[#FFC132]/10 to-transparent opacity-0 group-hover:opacity-100 blur-2xl transition-opacity duration-500">
+                </div>
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-[#FFC132]/10 rounded-2xl flex items-center justify-center text-[#FFC132] text-3xl mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 border border-[#FFC132]/20">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-4 group-hover:text-[#FFC132] transition-colors">Our
+                        Vision</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">To become the global standard for digital
+                        excellence, where every ambitious idea is seamlessly transformed into a cutting-edge
+                        technological reality.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Core Values -->
+            <div
+                class="relative group bg-white/5 backdrop-blur-xl border border-white/10 p-8 rounded-[2rem] overflow-hidden transition-all duration-500 hover:border-[#635091]/50 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#635091]/10 mt-0 lg:mt-8">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-br from-[#635091]/10 to-transparent opacity-0 group-hover:opacity-100 blur-2xl transition-opacity duration-500">
+                </div>
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-[#635091]/10 rounded-2xl flex items-center justify-center text-[#635091] text-3xl mb-6 group-hover:scale-110 group-hover:-rotate-6 transition-all duration-300 border border-[#635091]/20">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-2xl mb-4 group-hover:text-[#635091] transition-colors">Core
+                        Values</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Innovation, integrity, and collaboration are
+                        the cornerstones of our process. We don't just write code; we build enduring, impactful
+                        partnerships.</p>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div
+        class="w-full h-[2px] bg-gradient-to-r from-transparent via-[#635091]/45 via-[#FFC132]/50 via-[#635091]/45 to-transparent">
+    </div>
+
+    <section id="ProductSection" x-data="enhancedProductApp()" x-init="init()"
+        class="relative min-h-screen py-16 lg:py-24 overflow-hidden bg-gradient-to-b from-[#050505] via-[#0a0a0f] to-[#050505] transition-all duration-1000">
+
+        <!-- Animated Background Gradient -->
+        <div class="absolute inset-0 pointer-events-none opacity-20 lg:opacity-30"
+            :style="'background: radial-gradient(circle at ' + mouseX + '% ' + mouseY + '%, ' + products[activeIndex].color + ' 0%, transparent 70%)'">
+        </div>
+
+        <!-- Floating Particles Effect (Lighter on mobile) -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-30 lg:opacity-100">
+            <div
+                class="absolute top-20 left-10 w-30 lg:w-40 h-30 lg:h-40 bg-[#635091] rounded-full mix-blend-multiply filter blur-3xl animate-blob">
+            </div>
+            <div
+                class="absolute top-40 right-10 w-48 lg:w-72 h-48 lg:h-72 bg-[#FFC132] rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000">
+            </div>
+            <div
+                class="absolute bottom-20 left-20 w-48 lg:w-72 h-48 lg:h-72 bg-[#4a3b7a] rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+            <!-- Header Section with Animation -->
+            <div class="text-center mb-10 lg:mb-16" x-intersect="$el.classList.add('animate-fade-in-up')">
+                <span
+                    class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                    INNOVATION
+                    <span
+                        class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                    Our <span class="text-[#635091]">Products</span>
+                </h2>
+                <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">Discover our comprehensive suite of
+                    digital solutions designed to transform your business</p>
+            </div>
+
+            <!-- Main Content Grid - Stack on mobile, side-by-side on desktop -->
+            <div class="flex flex-col lg:grid lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+                <!-- Left Side - Enhanced Detail Panel (Appears above cards on mobile) -->
+                <div class="w-full lg:col-span-5 z-20 order-2 lg:order-1" x-show="activeIndex !== null"
+                    x-transition:enter="transition ease-out duration-500"
+                    x-transition:enter-start="opacity-0 translate-y-[20px] lg:translate-y-0 lg:translate-x-[-20px]"
+                    x-transition:enter-end="opacity-100 translate-y-0 lg:translate-x-0">
+                    <div
+                        class="backdrop-blur-xl bg-gradient-to-br from-white/10 to-white/5 p-5 sm:p-6 lg:p-8 rounded-2xl lg:rounded-[2rem] border border-white/10 shadow-2xl relative overflow-hidden group">
+                        <!-- Decorative Corner -->
+                        <div
+                            class="absolute -top-20 -right-20 w-32 lg:w-40 h-32 lg:h-40 bg-[#635091] rounded-full opacity-20 blur-3xl group-hover:scale-150 transition-transform duration-700">
+                        </div>
+
+                        <!-- Product Icon/Logo - Smaller on mobile -->
+                        <div class="flex items-center gap-3 lg:gap-4 mb-4 lg:mb-6">
+                            <div
+                                class="w-12 h-12 lg:w-16 lg:h-16 rounded-xl lg:rounded-2xl bg-gradient-to-br from-[#635091] to-[#FFC132] p-[2px]">
+                                <div class="w-full h-full rounded-xl lg:rounded-2xl bg-[#050505] flex items-center justify-center text-xl lg:text-3xl text-[#FFC132]"
+                                    x-html="products[activeIndex].icon"></div>
+                            </div>
+                            <div>
+                                <span class="text-[#FFC132] text-[10px] lg:text-sm font-mono"
+                                    x-text="products[activeIndex].category"></span>
+                                <h3 x-html="products[activeIndex].name.replace('Axon', '<span class=\'text-[#FFC132]\'>Axon</span>')"
+                                    class="text-xl lg:text-3xl font-bold text-white"></h3>
+                            </div>
+                        </div>
+
+                        <!-- Description with Typing Animation - Smaller text on mobile -->
+                        <div class="mb-4 lg:mb-6">
+                            <p id="product-desc"
+                                class="text-sm lg:text-base text-gray-300 leading-relaxed min-h-[60px] lg:min-h-[80px]">
+                            </p>
+                        </div>
+
+                        <!-- Key Features with Icons - 2 columns on mobile, grid on desktop -->
+                        <div class="grid grid-cols-2 gap-2 lg:gap-4 mb-4 lg:mb-6">
+                            <template x-for="(feature, idx) in products[activeIndex].features" :key="idx">
+                                <div class="flex items-center gap-1 lg:gap-2 text-xs lg:text-sm group/feature">
+                                    <div
+                                        class="w-5 h-5 lg:w-6 lg:h-6 rounded-lg bg-[#FFC132]/10 flex items-center justify-center group-hover/feature:bg-[#FFC132] transition-colors duration-300">
+                                        <i :class="feature.icon"
+                                            class="text-[10px] lg:text-xs text-[#FFC132] group-hover/feature:text-black transition-colors"></i>
+                                    </div>
+                                    <span class="text-gray-300 group-hover/feature:text-white transition-colors"
+                                        x-text="feature.text"></span>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- Technologies/Tools Used - Scrollable on mobile -->
+                        <div class="mb-4 lg:mb-6">
+                            <p class="text-[10px] lg:text-xs text-[#FFC132] font-mono mb-2 lg:mb-3">TECHNOLOGIES</p>
+                            <div class="flex flex-wrap gap-1 lg:gap-2">
+                                <template x-for="(tech, idx) in products[activeIndex].technologies" :key="idx">
+                                    <span
+                                        class="px-2 lg:px-3 py-0.5 lg:py-1 text-[10px] lg:text-xs bg-white/5 border border-white/10 rounded-full text-gray-300 hover:bg-[#635091] hover:text-white transition-all duration-300">
+                                        <i :class="tech.icon" class="mr-0.5 lg:mr-1 text-[8px] lg:text-[10px]"></i>
+                                        <span x-text="tech.name"></span>
+                                    </span>
+                                </template>
+                            </div>
+                        </div>
+
+                        <!-- Stats/Highlights - Smaller on mobile -->
+                        <div
+                            class="grid grid-cols-3 gap-2 lg:gap-4 mb-4 lg:mb-6 p-3 lg:p-4 bg-white/5 rounded-xl border border-white/5">
+                            <template x-for="(stat, idx) in products[activeIndex].stats" :key="idx">
+                                <div class="text-center">
+                                    <div class="text-base lg:text-xl font-bold text-[#FFC132]" x-text="stat.value">
+                                    </div>
+                                    <div class="text-[8px] lg:text-xs text-gray-400" x-text="stat.label"></div>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- Action Buttons - Full width on mobile -->
+                        <div class="flex gap-2 lg:gap-3">
+                            <a :href="'products/' + products[activeIndex].slug + '.html'"
+                                class="btn flex-1 text-center text-xs lg:text-sm uppercase tracking-wider flex items-center justify-center gap-1 lg:gap-2 group/btn font-bold no-underline">
+                                <span>Explore <i
+                                        class="fas fa-arrow-right group-hover/btn:translate-x-1 transition-transform text-[10px] lg:text-xs ml-2"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - 3D Card Carousel (Appears first on mobile) -->
+                <div
+                    class="w-full lg:col-span-7 relative h-[400px] sm:h-[450px] lg:h-[600px] flex justify-center items-center perspective-2000 order-1 lg:order-2 mb-6 lg:mb-0">
+                    <!-- Navigation Arrows - Hidden on mobile (use dots instead) -->
+                    <button @click="prevProduct" aria-label="Previous Product"
+                        class="hidden lg:flex absolute -left-4 xl:left-0 z-30 w-10 lg:w-12 h-10 lg:h-12 rounded-full bg-white/5 border border-white/10 items-center justify-center text-white hover:bg-[#635091] hover:scale-110 transition-all duration-300 group">
+                        <i class="fas fa-chevron-left group-hover:translate-x-[-2px] transition-transform text-sm"></i>
+                    </button>
+                    <button @click="nextProduct" aria-label="Next Product"
+                        class="hidden lg:flex absolute -right-4 xl:right-0 z-30 w-10 lg:w-12 h-10 lg:h-12 rounded-full bg-white/5 border border-white/10 items-center justify-center text-white hover:bg-[#635091] hover:scale-110 transition-all duration-300 group">
+                        <i class="fas fa-chevron-right group-hover:translate-x-[2px] transition-transform text-sm"></i>
+                    </button>
+
+                    <!-- 3D Cards - Smaller on mobile -->
+                    <template x-for="(p, index) in products" :key="index">
+                        <div @click="activeIndex = index; animateText()" :style="getCardStyle(index)"
+                            class="absolute w-[180px] sm:w-[220px] lg:w-[280px] h-[260px] sm:h-[320px] lg:h-[380px] rounded-2xl lg:rounded-[2rem] overflow-hidden cursor-pointer transition-all duration-700 ease-out group/card"
+                            :class="{'z-20': index === activeIndex, 'z-10': index !== activeIndex}">
+
+                            <!-- Card Image with Overlay -->
+                            <div class="absolute inset-0">
+                                <img :src="p.image" :alt="p.name" width="280" height="380"
+                                    class="w-full h-full object-cover transition-transform duration-700 group-hover/card:scale-110">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"
+                                    :class="index === activeIndex ? 'opacity-60' : 'opacity-80'"></div>
+                            </div>
+
+                            <!-- Card Content - Smaller text on mobile -->
+                            <div class="absolute inset-x-0 bottom-0 p-3 sm:p-4 lg:p-6 z-20 transform transition-transform duration-500"
+                                :class="index === activeIndex ? 'translate-y-0' : 'translate-y-8 lg:translate-y-12 group-hover/card:translate-y-4 lg:group-hover/card:translate-y-6'">
+
+                                <!-- Category Badge -->
+                                <span
+                                    class="inline-block px-2 lg:px-3 py-0.5 lg:py-1 text-[8px] lg:text-xs font-mono bg-[#FFC132] text-black rounded-full mb-1 lg:mb-2"
+                                    x-text="p.category"></span>
+
+                                <!-- Product Name -->
+                                <h3 class="text-white font-bold text-sm sm:text-base lg:text-xl mb-1 lg:mb-2 leading-tight"
+                                    x-html="p.name.replace('Axon', '<span class=\'text-[#FFC132]\'>Axon</span>')"></h3>
+
+                                <!-- Short Description (visible on hover/active) -->
+                                <p class="text-gray-300 text-[10px] sm:text-xs lg:text-sm mb-2 lg:mb-3 opacity-0 max-h-0 transition-all duration-500"
+                                    :class="index === activeIndex ? 'opacity-100 max-h-20' : 'group-hover/card:opacity-100 group-hover/card:max-h-20'"
+                                    x-text="p.shortDesc"></p>
+
+                                <!-- Feature Icons (appear on hover) - Smaller on mobile -->
+                                <div class="flex gap-1 lg:gap-2 opacity-0 transition-all duration-500 delay-100"
+                                    :class="index === activeIndex ? 'opacity-100' : 'group-hover/card:opacity-100'">
+                                    <template x-for="(icon, idx) in p.icons" :key="idx">
+                                        <div
+                                            class="w-5 h-5 lg:w-8 lg:h-8 rounded-lg bg-white/10 flex items-center justify-center backdrop-blur-sm">
+                                            <i :class="icon" class="text-[8px] lg:text-sm text-[#FFC132]"></i>
+                                        </div>
+                                    </template>
+                                </div>
+                            </div>
+
+                            <!-- Active Indicator -->
+                            <div class="absolute top-2 lg:top-4 right-2 lg:right-4 w-1.5 lg:w-2 h-1.5 lg:h-2 rounded-full bg-[#FFC132] shadow-glow"
+                                :class="index === activeIndex ? 'opacity-100' : 'opacity-0'"></div>
+                        </div>
+                    </template>
+                </div>
+            </div>
+
+            <!-- Progress Indicators - Visible on mobile for navigation -->
+            <div class="flex justify-center gap-1 lg:gap-2 mt-6 lg:mt-8">
+                <template x-for="(p, index) in products" :key="index">
+                    <button @click="activeIndex = index" class="group">
+                        <div class="w-8 sm:w-10 lg:w-12 h-1 rounded-full transition-all duration-300"
+                            :class="index === activeIndex ? 'w-10 sm:w-14 lg:w-16 bg-[#FFC132]' : 'w-6 sm:w-8 lg:w-10 bg-white/20 group-hover:bg-white/40'">
+                        </div>
+                    </button>
+                </template>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div
+        class="w-full h-[2px] bg-gradient-to-r from-transparent via-[#635091]/45 via-[#FFC132]/50 via-[#635091]/45 to-transparent">
+    </div>
+
+    <section id="Services" class="py-16 lg:py-24 bg-[#050505] relative overflow-hidden" x-data="servicesApp()"
+        x-init="init()">
+        <!-- Background Effects -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-[#635091]/20 rounded-full filter blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-[#FFC132]/20 rounded-full filter blur-3xl"></div>
+        </div>
+
+        <div class="text-center mb-10 lg:mb-16">
+            <span
+                class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                CAPABILITIES
+                <span
+                    class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+            </span>
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                Our <span class="text-[#635091]">Services</span>
+            </h2>
+            <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">
+                Comprehensive digital solutions tailored to elevate your business
+            </p>
+        </div>
+
+        <!-- Services Grid - Shows only visible services -->
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-8 relative z-10">
+            <template x-for="(service, index) in visibleServices" :key="index">
+                <div
+                    class="service-card group relative h-[350px] sm:h-[400px] lg:h-[450px] rounded-2xl lg:rounded-[2rem] overflow-hidden border border-white/10 hover:border-[#FFC132]/30 transition-all duration-500">
+                    <!-- Background Image -->
+                    <img :src="service.image" width="400" height="450"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        :alt="service.title">
+
+                    <!-- Gradient Overlay -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0D0D0E] via-[#0D0D0E]/80 to-transparent opacity-90 group-hover:opacity-80 transition-opacity duration-500">
+                    </div>
+
+                    <!-- Icon - Responsive sizing -->
+                    <div class="absolute top-6 left-6 lg:top-8 lg:left-8 w-10 h-10 lg:w-14 lg:h-14 bg-[#050505]/80 backdrop-blur-md rounded-xl lg:rounded-2xl border border-white/20 flex items-center justify-center z-20 transition-all duration-500 group-hover:scale-75 group-hover:opacity-30 group-hover:-translate-y-2"
+                        :style="'border-color: ' + service.color + '30'">
+                        <i :class="service.icon" class="text-lg lg:text-2xl" :style="'color: ' + service.color"></i>
+                    </div>
+
+                    <!-- Content - Responsive text sizes -->
+                    <div
+                        class="absolute inset-x-0 bottom-0 p-5 lg:p-8 lg:pt-6 z-20 transform transition-transform duration-500 translate-y-0 lg:translate-y-6 group-hover:translate-y-0">
+                        <h3 class="text-xl lg:text-2xl font-bold text-white mb-2 lg:mb-3" x-html="service.title"></h3>
+
+                        <!-- Features List (visible on hover) -->
+                        <div
+                            class="space-y-1 lg:space-y-2 mb-3 lg:mb-4 opacity-0 max-h-0 group-hover:opacity-100 group-hover:max-h-40 transition-all duration-500 delay-100 overflow-hidden">
+                            <template x-for="(feature, idx) in service.features" :key="idx">
+                                <div class="flex items-center gap-2">
+                                    <i class="fas fa-check-circle text-xs" :style="'color: ' + service.color"></i>
+                                    <span class="text-gray-300 text-xs lg:text-sm" x-text="feature"></span>
+                                </div>
+                            </template>
+                        </div>
+
+                        <!-- Description - appears on hover -->
+                        <p class="text-gray-300 text-xs lg:text-sm leading-relaxed mb-3 lg:mb-4 opacity-0 max-h-0 group-hover:opacity-100 group-hover:max-h-40 transition-all duration-500 delay-200 text-justify"
+                            x-text="service.description"></p>
+
+
+                    </div>
+
+                    <!-- Corner Accent -->
+                    <div
+                        class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-transparent to-white/5 rounded-bl-3xl">
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="text-center mt-10 lg:mt-16" x-show="!showAll">
+            <button @click="loadMore"
+                class="btn inline-flex items-center justify-center font-bold text-sm lg:text-base">
+                <span>Load More Services
+                    <span class="inline-flex items-center gap-1 mx-2">
+                        <span class="w-1.5 h-1.5 bg-[#FFC132] rounded-full animate-pulse"></span>
+                        <span class="w-1.5 h-1.5 bg-[#FFC132] rounded-full animate-pulse animation-delay-200"></span>
+                        <span class="w-1.5 h-1.5 bg-[#635091] rounded-full animate-pulse animation-delay-400"></span>
+                    </span>
+                    <i class="fas fa-arrow-down group-hover:translate-y-1 transition-transform duration-300"></i>
+                </span>
+            </button>
+        </div>
+
+        <!-- Show Less Button (appears when all services are visible) -->
+        <div class="text-center mt-10 lg:mt-16" x-show="showAll">
+            <button @click="showLess"
+                class="btn inline-flex items-center justify-center font-bold text-sm lg:text-base">
+                <span>Show Less <i
+                        class="fas fa-arrow-up group-hover:-translate-y-1 transition-transform duration-300 ml-2"></i></span>
+            </button>
+        </div>
+
+        <!-- Service Counter -->
+        <div class="text-center mt-6 lg:mt-8">
+            <p class="text-gray-500 text-xs lg:text-sm">
+                Showing <span x-text="visibleServices.length"></span> of <span x-text="services.length"></span> services
+            </p>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div
+        class="w-full h-[1px] bg-gradient-to-r from-transparent via-[#635091]/20 via-[#FFC132]/25 via-[#635091]/20 to-transparent">
+    </div>
+
+    <!-- Our Clients — Enhanced Infinite Marquee -->
+    <section id="Clients" class="clients-section">
+        <div class="clients-container">
+            <div class="text-center mb-10 lg:mb-16">
+                <span
+                    class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                    TRUSTED PARTNERSHIPS
+                    <span
+                        class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                    Our <span class="text-[#635091]">Clients</span>
+                </h2>
+                <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">
+                    Trusted by industry leaders to deliver cutting-edge digital solutions.
+                </p>
+            </div>
+
+            <div class="clients-cloud" x-data="logoCloudApp()" x-init="init()">
+                <template x-for="(row, idx) in rows" :key="idx">
+                    <div class="cloud-row">
+                        <template x-for="(logo, lIdx) in row" :key="lIdx">
+                            <div class="client-card" :title="logo.name">
+                                <img :src="logo.src" :alt="logo.name + ' Logo'" width="220" height="100">
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Separator -->
+    <div
+        class="w-full h-[2px] bg-gradient-to-r from-transparent via-[#635091]/45 via-[#FFC132]/50 via-[#635091]/45 to-transparent">
+    </div>
+
+    <section id="contact" class="contact-us-section">
+        <div class="contact-main-container">
+            <div class="text-center mb-10 lg:mb-16">
+                <span
+                    class="text-[#FFC132] font-mono tracking-[0.3em] uppercase text-[10px] lg:text-xs mb-3 relative inline-block">
+                    GET IN TOUCH
+                    <span
+                        class="absolute -bottom-1 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#FFC132] to-transparent"></span>
+                </span>
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-2 lg:mb-4">
+                    Contact <span class="text-[#635091]">Us</span>
+                </h2>
+                <p class="text-sm lg:text-base text-gray-400 max-w-2xl mx-auto px-4">
+                    Reach out to us for support or to learn more about our services.
+                </p>
+            </div>
+
+            <div class="contact-split-wrapper">
+                <div class="contact-form-side">
+                    <h3>Send us a message</h3>
+                    <div x-data="{ submitted: window.location.search.includes('success') }">
+                        <form id="contact-form" x-show="!submitted" @submit.prevent="sendEmail($el, $data)"
+                            method="POST">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="form-group">
+                                    <input type="text" id="name" name="name" required placeholder=" " />
+                                    <label for="name" class="form-label" data-text="NAME">Name</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" required placeholder=" " />
+                                    <label for="email" class="form-label" data-text="EMAIL">Email</label>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="form-group">
+                                    <input type="text" id="phone" name="phone" required placeholder=" " />
+                                    <label for="phone" class="form-label" data-text="PHONE">Phone Number</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="company" name="company" required placeholder=" " />
+                                    <label for="company" class="form-label" data-text="COMPANY">Company Name</label>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="form-group">
+                                    <input type="number" id="employees" name="employees" required placeholder=" " />
+                                    <label for="employees" class="form-label" data-text="EMPLOYEES">No. of
+                                        Employees</label>
+                                </div>
+                                <div class="form-group">
+                                    <select id="businessType" name="businessType" required>
+                                        <option value="" disabled selected hidden></option>
+                                        <option value="Retail / E-commerce">Retail / E-commerce</option>
+                                        <option value="Wholesale / Distribution">Wholesale / Distribution</option>
+                                        <option value="Education / School">Education / School</option>
+                                        <option value="Healthcare / Medical">Healthcare / Medical</option>
+                                        <option value="Tech / Software / IT">Tech / Software / IT</option>
+                                        <option value="Hospitality / Restaurant">Hospitality / Restaurant</option>
+                                        <option value="Services / Consulting">Services / Consulting</option>
+                                        <option value="Manufacturing">Manufacturing</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <label for="businessType" class="form-label" data-text="TYPE">Business Type</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="description" name="description" required placeholder=" "
+                                    rows="4"></textarea>
+                                <label for="description" class="form-label" data-text="DESCRIPTION">Description /
+                                    Message</label>
+                            </div>
+
+                            <button type="submit" class="btn">
+                                <span>
+                                    Send Message
+                                </span>
+                            </button>
+                        </form>
+                        <div x-show="submitted" x-transition
+                            class="success-message p-8 text-center bg-[#635091]/20 border border-[#635091]/50 rounded-2xl animate-fade-in-up">
+                            <i class="fas fa-circle-check text-[#FFC132] text-5xl mb-4"></i>
+                            <h3 class="text-white font-bold text-2xl mb-2">Message Sent!</h3>
+                            <p class="text-gray-300">Thank you for reaching out. Our team will contact you shortly.</p>
+                            <button @click="submitted = false"
+                                class="mt-6 text-[#FFC132] font-bold hover:underline">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info-side">
+                    <div class="info-content">
+                        <h3>Contact Us</h3>
+                        <div class="contact-accent-line "></div>
+                        <p>Reach out to us for support or to learn more about our services.</p>
+
+                        <div class="info-details">
+                            <div class="detail-box">
+                                <i class="me-2 fas fa-location-dot"></i>
+                                <p><strong>Address:</strong> <a
+                                        href="https://www.google.com/maps/search/?api=1&query=Plot%20A-80%20Kathiawar%20Society%20Karachi"
+                                        target="_blank">Plot # A-80, 1, Kathiawar Co-Operative Housing Society
+                                        Kathiawar Society Scheme 33 Sector 19 A Gulzar E Hijri Scheme 33, Karachi,
+                                        Pakistan</a>
+                                </p>
+                            </div>
+                            <div class="detail-box">
+                                <i class="fas fa-phone"></i>
+                                <p><strong>Phone:</strong> <a href="tel:+923218961396">+92 321 896 1396</a></p>
+                            </div>
+                            <div class="detail-box">
+                                <i class="fas fa-envelope"></i>
+                                <p><strong>Email:</strong> <a href="mailto:info@binaryaxon.com">info@binaryaxon.com</a>
+                                </p>
+                            </div>
+                            <div class="detail-box">
+                                <i class="fas fa-globe"></i>
+                                <p><strong>Website:</strong> <a href="https://www.binaryaxon.com"
+                                        target="_blank">www.binaryaxon.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+
+
+
+
+        <div class="footer-main">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <img src="assets/images/Binary_Axon_logo_2307.webp" alt="Binary Axon Logo" class="footer-logo"
+                        width="160" height="35">
+                    <p class="subsidiary">a subsidiary of Constellation Software Inc.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <nav class="footer-nav">
+                        <a href="#home">Home</a>
+                        <a href="#HowWeWork">Workflow</a>
+                        <a href="#Aboutus">About Us</a>
+                        <a href="#Services">Services</a>
+                        <a href="#ProductSection">Products</a>
+                        <a href="#Clients">Our Clients</a>
+                    </nav>
+                    <p class="footer-description">
+                        Binary Axon provides a wealth of technical and business expertise to its customers,
+                        transforming ideas into tech reality with scalable software solutions since 2020.
+                    </p>
+                    <div class="footer-contacts">
+                        <a href="mailto:info@binaryaxon.com">info@binaryaxon.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2020 to 2026 <a href="https://www.binaryaxon.com" target="_blank"
+                    style="color: inherit; text-decoration: none;">www.BinaryAxon.com</a> All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script>
+        window.turnBookPage = function (direction) {
+            if (window.magicBook) {
+                window.magicBook.turnPage(direction);
+            }
+        };
+    </script>
+
+
+
+    <!-- Demo Request Modal -->
+    <div x-show="showDemoModal" x-transition:enter="transition ease-out duration-300"
+        x-transition:enter-start="opacity-0 scale-90" x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition ease-in duration-200" x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-90"
+        class="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+        @keydown.escape.window="showDemoModal = false" style="display: none;">
+
+        <div class="relative w-full max-w-lg bg-[#0a0a0c] border border-white/10 rounded-3xl overflow-hidden shadow-2xl shadow-[#635091]/20"
+            @click.away="showDemoModal = false">
+
+            <!-- Modal Header -->
+            <div
+                class="p-6 border-b border-white/5 flex justify-between items-center bg-gradient-to-r from-[#635091]/20 to-transparent">
+                <div>
+                    <h2 class="text-white font-bold text-2xl">Request Demo</h2>
+                    <p class="text-[#FFC132] text-xs font-mono uppercase mt-1" x-text="'Product: ' + demoProductName">
+                    </p>
+                </div>
+                <button @click="showDemoModal = false" class="text-gray-400 hover:text-white transition-colors"
+                    aria-label="Close modal">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-8">
+                <template x-if="!demoSubmitted">
+                    <form @submit.prevent="sendEmail($el, $data)" method="POST" class="space-y-6">
+                        <input type="hidden" name="productName" :value="demoProductName">
+
+                        <div class="form-group relative">
+                            <input type="text" id="modal-name" name="name" required placeholder=" "
+                                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-[#FFC132] outline-none transition-all peer" />
+                            <label for="modal-name"
+                                class="absolute left-4 top-3 text-gray-500 transition-all peer-placeholder-shown:top-3 peer-placeholder-shown:text-base peer-focus:-top-2 peer-focus:text-xs peer-focus:text-[#FFC132] bg-[#0a0a0c] px-1 -top-2 text-xs">Full
+                                Name</label>
+                        </div>
+
+                        <div class="form-group relative">
+                            <input type="email" id="modal-email" name="email" required placeholder=" "
+                                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-[#FFC132] outline-none transition-all peer" />
+                            <label for="modal-email"
+                                class="absolute left-4 top-3 text-gray-500 transition-all peer-placeholder-shown:top-3 peer-placeholder-shown:text-base peer-focus:-top-2 peer-focus:text-xs peer-focus:text-[#FFC132] bg-[#0a0a0c] px-1 -top-2 text-xs">Email
+                                Address</label>
+                        </div>
+
+                        <div class="form-group relative">
+                            <textarea id="modal-description" name="description" required placeholder=" " rows="4"
+                                class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-[#FFC132] outline-none transition-all peer"></textarea>
+                            <label for="modal-description"
+                                class="absolute left-4 top-3 text-gray-500 transition-all peer-placeholder-shown:top-3 peer-placeholder-shown:text-base peer-focus:-top-2 peer-focus:text-xs peer-focus:text-[#FFC132] bg-[#0a0a0c] px-1 -top-2 text-xs">Specific
+                                Requirements</label>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-4 bg-gradient-to-r from-[#FFC132] to-[#635091] text-black font-bold rounded-xl hover:scale-[1.02] active:scale-[0.98] transition-all uppercase tracking-widest">
+                            Send Request
+                        </button>
+                    </form>
+                </template>
+
+                <template x-if="demoSubmitted">
+                    <div class="text-center py-8 animate-fade-in">
+                        <div
+                            class="w-20 h-20 bg-[#FFC132]/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-[#FFC132]/50">
+                            <i class="fas fa-check text-4xl text-[#FFC132]"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-2xl mb-3">Request Received!</h3>
+                        <p class="text-gray-400 mb-8">Thank you for your interest in <span class="text-white font-bold"
+                                x-text="demoProductName"></span>. Our team will contact you shortly to schedule your
+                            personalized demo.</p>
+                        <button @click="showDemoModal = false; demoSubmitted = false"
+                            class="text-[#FFC132] font-bold hover:underline">Close Window</button>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
